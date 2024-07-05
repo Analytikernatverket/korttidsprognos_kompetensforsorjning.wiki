@@ -37,8 +37,8 @@ För varje år läggs de utgående och ingående flödena tillsamman och skapar 
 Modellen kan användas på i princip vilken geografisk indelning som helst. Grundmodellen bygger på kommuner som aggregeras upp i större delregioner. Prognosen görs på aggregaten av kommuner.
 # Efterfrågan
 Efterfrågan på kompetens beskrivs utifrån utvecklingen av två variabler, förändring av utbildningens matchade förvärvsgrad och förändringen av utbildningens lön i relation till medianen i delregionen.
-# Matchad förvärvsgrad
+## Matchad förvärvsgrad
 Den matchade förvärvsgraden mätts som andelen individer där matchningen mellan utbildning och yrke är fullständig i förhållande till samtliga individer med utbildningen i populationen.
-Relativlöneförändring
+## Relativlöneförändring
 # Sammanvägning av prognoserna
 
