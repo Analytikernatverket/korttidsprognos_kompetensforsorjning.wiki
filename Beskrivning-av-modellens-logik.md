@@ -57,6 +57,10 @@ Prognosen startar vid ett basår (år 0), det senaste året som det finns data f
 För varje år läggs de utgående och ingående flödena tillsamman och skapar antalet individer med respektive utbildning. Beräkningarna sker för varje ålder för sig och för varje nytt prognosår blir individerna ett år äldre. Modellen påminner i mycket modellen för en befolkningsprognos.
 
 Modellen kan användas på i princip vilken geografisk indelning som helst. Grundmodellen bygger på kommuner som aggregeras upp i större delregioner. Prognosen görs på aggregaten av kommuner.
+
+Utbudet i procent under prognosperioden jämförs med områdets förändrade utbud på så sätt att områdets utbudsförändring subtraheras från utbildningens. Detta för att utbudet är alltid relativt till hela arbetsmarknaden och en ökning mindre än arbetsmarknaden innebär en utbudsminskning och att det är lättare att få jobb.
+
+Minskar utbudet med mer än ett tröskelvärde, som sätts i styrfil.xlsx, anses det vara lättare att få jobb. Ökar utbudet mer än tröskelvärdet anses det svårare att få jobb. Tröskelvärdet är symmetriskt och minskningen är därför -1*tröskelvärdet i styrfil.xlsx. En förändring mellan tröskelvärdena anses indikera en oförändrad arbetsmarknad.
 # Efterfrågan
 Efterfrågan på kompetens beskrivs utifrån utvecklingen av två variabler, förändring av utbildningens matchade förvärvsgrad och förändringen av utbildningens lön i relation till medianen i delregionen.
 ## Matchad förvärvsgrad
