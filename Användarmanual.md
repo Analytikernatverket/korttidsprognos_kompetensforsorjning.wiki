@@ -21,18 +21,22 @@ Prognosmodellen finns på analytikernätverkets github och kan laddas ner därif
 
 Modellen laddas upp på Mona. Se till att bevara mappstrukturen. Är det problem med att ladda upp så kontakta Monasupporten på [mona@scb.se](mailto:mona@scb.se) så hjälper de er. Bäst är om de kan ladda upp zip-filen så att mappstrukturen bevaras.
 
-**Viktigt**: När filerna är uppladdade så se till att projektnummert i SQL-koden är rätt. Det finns SQL-koder i sql-filerna i mappen SQL.
+_Viktigt_: När filerna är uppladdade så se till att projektnummert i SQL-koden är rätt. Det finns SQL-koder i sql-filerna i mappen SQL.
 
 Det finns också sql-kod i följande R-skript.
 I mappen \Modellfiler:
 * 1_KoefficientSkattning.R
+
 I mappen \Modellfiler\Delfiler som har sql-kod är; 
 * A_utbudsprognos.R,
 * B_efterfrågeanalys.R
+
 I Mappen \Modellfiler\Hjälpfiler;
 * inlasningStyrvariabler
+
 För att få rätt layout på PowerPointen måste PowerPoint-filen \Korttidsprognos\Modellfiler\Delfiler\E:PowerpointHjälpfiler\mall_utskriftsprognos.potx ändras så att den motsvarar din regions grafiska profil. Gör en backup av orginalfilen så det går att komma tillbaka om det blir fel. Tänk på att textrutorna inte får ändras, då hittar inte skripten var de ska lägga bilderna.
-Tänk på att personnummer ibland används i koden och de är också märkta med projektnummer.
+
+_Tänk på att_ personnummer ibland används i koden och de är också märkta med projektnummer.
 # Förberedelser inför körning av prognosen.
 Innan modellen körs måste den konfigureras. Det görs i excelfilen styrfil.xlsx som finns i mappen \Modellfiler\Hjälpfiler\.
 ## Styrfil.xlsx
