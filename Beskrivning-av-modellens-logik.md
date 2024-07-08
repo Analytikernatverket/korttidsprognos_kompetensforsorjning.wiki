@@ -61,6 +61,14 @@ Modellen kan användas på i princip vilken geografisk indelning som helst. Grun
 Efterfrågan på kompetens beskrivs utifrån utvecklingen av två variabler, förändring av utbildningens matchade förvärvsgrad och förändringen av utbildningens lön i relation till medianen i delregionen.
 ## Matchad förvärvsgrad
 Den matchade förvärvsgraden mätts som andelen individer där matchningen mellan utbildning och yrke är fullständig i förhållande till samtliga individer med utbildningen i populationen.
+
+Data för matchad förvärvsgrad finns från 2016 vilket gör det svårt att skatta en trend. I stället används förändringen i procentenheter de senaste åren. Antal år bestäms i styrfil.xlsx. Denna förändring antals visa på utvecklingen under prognosperioden.
+
+Ökar den beräknade matchade förvärvsgraden över ett tröskelvärde, som ställs in i styrfil.xlsx, anses det vara lättare att få jobb under prognosperioden. Minskar förvärvsgraden under ett tröskelvärde anses det svårare att få jobb. Tröskelvärdet är symmetriskt och minskningen är därför -1*tröskelvärdet i styrfil.xlsx. En förändring mellan tröskelvärdena anses indikera en oförändrad arbetsmarknad.
+
 ## Relativlöneförändring
+Den relativa lönen är medianinkomsten för utbildningen i förhållande till medianinkomsten i det geografiska området. Den beräknas som kvoten mellan utbildningens medianinkomst och det geografiska områdets medianinkomst. En kvot på ett innebär samma medianinkomst som områdets. En kvot högre än ett innebär att relativinkomsten är högre än området och lägre än ett innebär att realinkomsten är lägre än ett.
+
+Förändringen i relativlönen mäts i förändringen i procentenheter de senaste åren, antal år bestäms i styrfil.xlsx. I styrfil.xlsx bestäms även tröskelvärden i procentenheter. Ökar relativlönen över tröskelvärdet bedöms det som lättare att få jobb och minskar den under tröskelvärdet bedöms det som svårare att få jobb. Tröskelvärdet är symmetriskt och minskningen är därför -1*tröskelvärdet i styrfil.xlsx. En förändring mellan tröskelvärdena anses indikera en oförändrad arbetsmarknad.
 # Sammanvägning av prognoserna
 
