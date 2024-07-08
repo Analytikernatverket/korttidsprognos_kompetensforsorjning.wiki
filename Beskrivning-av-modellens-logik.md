@@ -40,6 +40,7 @@ _〖Antal examinerade〗_t=Historisk andel som examinerats *〖Antal med utbildn
 Fördelen med denna metod är att det inte behövs skattas en flödes¬matris med varje vidareutbildning från en utbildning till alla andra tänkbara. Nackdelen är att felkällan blir lite större, men med tanke på den korta prognoshorisonten bör detta inte ställa till något större problem.
 ## Flyttflöde
 Flyttflödet består av de som flyttar in eller ut ur en delregion mellan två år. De som är folkbokförda i delregionen under aktuellt år men inte året innan benämns inflyttade. De som var folkbokförda året innan aktuellt år men inte under det aktuella året benämns utflyttade.
+
 Flyttflödet skattas på samma sätt som utbildningsflödet med antalet in- och utflyttade i förhållande till antalet med utbildningen året innan. Formlerna är:
 
 _〖Antal inflyttade〗_t=Historisk andel som inflyttat*〖Antal med utbildningen〗_(t-1)_
@@ -50,8 +51,11 @@ _〖Antal utflyttade〗_t=Historisk andel som utflyttat *〖Antal med utbildning
 
 ## Utbudsprognosens beräkning
 Modellen skattas på samma sätt som en befolkningsprognos. Först skattas sannolikheter för att en individ deltar i utbildningsflödet och i vilken riktning. Dessa sannolikheter är grunden för själva prognosen.
+
 Prognosen startar vid ett basår (år 0), det senaste året som det finns data för, och beräknar flödena till nästa år utifrån de tidigare skattade sannolikheterna. När det nya året (år 1) är färdig skattat så blir det ett nytt basår för skattningarna av nästa år (år 2). Modellen fortsätter sedan beräkna år efter år till hela prognosperioden är beräknad. 
+
 För varje år läggs de utgående och ingående flödena tillsamman och skapar antalet individer med respektive utbildning. Beräkningarna sker för varje ålder för sig och för varje nytt prognosår blir individerna ett år äldre. Modellen påminner i mycket modellen för en befolkningsprognos.
+
 Modellen kan användas på i princip vilken geografisk indelning som helst. Grundmodellen bygger på kommuner som aggregeras upp i större delregioner. Prognosen görs på aggregaten av kommuner.
 # Efterfrågan
 Efterfrågan på kompetens beskrivs utifrån utvecklingen av två variabler, förändring av utbildningens matchade förvärvsgrad och förändringen av utbildningens lön i relation till medianen i delregionen.
