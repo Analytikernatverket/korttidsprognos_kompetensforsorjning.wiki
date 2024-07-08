@@ -70,7 +70,9 @@ Undermappen Delfiler har en undermapp, E_PowerpointHjälpfiler. Dessa filer är 
 1.	mall_utbildningsprognos.potx
 2.	theme_skane_mod.R
 
-mall_utbildningsprognos.potx är en powerpointfil som innehåller platshållare för diagram och texter som genereras av E_skapa_powerpoint och utseendet för den slutliga ppt-bilden. Platshållarna ska inte ändras, däremot kan utseendet anpassas till organisationen som gör prognosen. theme_skane_mod.R innehåller de färger som ska användas när diagrammen görs av koden.
+_mall_utbildningsprognos.potx_ är en powerpointfil som innehåller platshållare för diagram och texter som genereras av E_skapa_powerpoint och utseendet för den slutliga ppt-bilden. Platshållarna ska inte ändras, däremot kan utseendet anpassas till organisationen som gör prognosen.
+
+_theme_skane_mod.R_ innehåller de färger som ska användas när diagrammen görs av koden.
 
 Mappen SQL innehåller de sql-skript som sätter upp data i Monas sql-server för prognosanvändningen. Skripten körs innan prognosarbetet börjas och körs i bokstavsordning.
 
