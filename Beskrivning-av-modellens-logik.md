@@ -83,4 +83,8 @@ Både utbudsprognosen och efterfrågeprognosen har ett värde mellan minus två 
 * Poäng mellan -1 och 1 innebär oförändrad arbetsmarknad.
 * Poäng > 1 innebär att det är lättare att få jobb.
 
+För utbudet sätts poängen så att utbildningen får 2 poäng om det är lättare att få jobb och minus två om det är svårare att få jobb. Är arbetsmarknaden oförändrad sätt noll poäng. Observera att ett minskat utbud innebär en positiv poäng.
+
+Efterfrågans två variabler får var för sig poäng mellan minus ett och plus ett. Plus ett innebär att det är lättare att få jobb och minus ett att det är svårare att få jobb. Poängtalen läggs samman för ett sammanlagd poäng för efterfrågan. Poäng större än noll innebär att det är lättare att få jobb och mindre än noll att det är svårare att få jobb.
+
 
