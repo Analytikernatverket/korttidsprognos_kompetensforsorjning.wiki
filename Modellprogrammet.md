@@ -1,61 +1,60 @@
 Hela modellen finns samlad i en projektfil i roten av installationen. Filen Korttidsprognos.Rproj är gjort i R-studio. Alla R-skript är dokumenterade i koden för att göra det lätt att följa.
 
 Modellen är organiserad i mappar enligt följande struktur:
-•	Konfiguration
+* Konfiguration
+* * styrfil.xlsx
 
-o	styrfil.xlsx
+* Modellfiler
 
-•	Modellfiler
+* * * Delfiler
 
-o	Delfiler
+* * * E_PowerpointHjälpfiler
 
-	E_PowerpointHjälpfiler
+* * * * fskapa_dia.R
 
-•	fskapa_dia.R
+* * * * fskapa_flodesdiagram.R
 
-•	fskapa_flodesdiagram.R
+* * * * ftrafikljus_texter.R
 
-•	ftrafikljus_texter.R
+* * * * ftrafikljusdia2.R
 
-•	ftrafikljusdia2.R
+* * * * mall_utbildningsprognos.potx
 
-•	mall_utbildningsprognos.potx
+* * * * theme_skane_mod-R
 
-•	theme_skane_mod-R
+* * * A_utbudsprognos.R
 
-	A_utbudsprognos.R
+* * * B_efterfrågeanalys.R
 
-	B_efterfrågeanalys.R
+* * * C_poangbedömning.R
 
-	C_poangbedömning.R
+* * * D_Rapporttabell.R
 
-	D_Rapporttabell.R
+* * * E_skapa_powerpoint.R
 
-	E_skapa_powerpoint.R
+* * * * Hjälpfiler
 
-o	Hjälpfiler
+* * * * * inlasningStyrvariabler.R
 
-	inlasningStyrvariabler.R
+* * 1_KoefficientSkattning.R
 
-o	1_KoefficientSkattning.R
+* * 2_Prognoskörning
 
-o	2_Prognoskörning
+* Resultatfiler
 
-•	Resultatfiler
+* SQL
 
-•	SQL
+* * A.KP_Match_20.sql
 
-o	A.KP_Match_20.sql
+* * B.KP_Stativ.sql
 
-o	B.KP_Stativ.sql
+* * C.KP_utbTillhorighet.sql
 
-o	C.KP_utbTillhorighet.sql
+* * D.KP_indataFlode.sql
 
-o	D.KP_indataFlode.sql
+* * E.KP_syssPerUtbGrp.sql
 
-o	E.KP_syssPerUtbGrp.sql
-
-•	tmpFiler
+* tmpFiler
 
 Mapparna Resultatfiler och tmpFiler är tomma och fylls med resultat när prognosen körs. Filer i mappen tmpFiler raderas efter köring. I Resultatfiler finns powerpointpresentationerna och två resultatfiler. En som sammanfattar resultaten, prognosresultat.xlsx, och en stor fil där hela flödet uppdelat på ålder och prognos år finns, prognosresultat_år_ålder.xlsx. Den senare är stor och det kan vara svårt att ladda ner den från Mona. Därför är den separerad från prognosresultat.xlsx.
 I mappen Konfiguration finns styrfil.xlsx, vilken beskrivs i användarmanualen.
