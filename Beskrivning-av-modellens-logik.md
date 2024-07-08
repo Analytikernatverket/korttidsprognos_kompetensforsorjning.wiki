@@ -71,4 +71,12 @@ Den relativa lönen är medianinkomsten för utbildningen i förhållande till m
 
 Förändringen i relativlönen mäts i förändringen i procentenheter de senaste åren, antal år bestäms i styrfil.xlsx. I styrfil.xlsx bestäms även tröskelvärden i procentenheter. Ökar relativlönen över tröskelvärdet bedöms det som lättare att få jobb och minskar den under tröskelvärdet bedöms det som svårare att få jobb. Tröskelvärdet är symmetriskt och minskningen är därför -1*tröskelvärdet i styrfil.xlsx. En förändring mellan tröskelvärdena anses indikera en oförändrad arbetsmarknad.
 # Sammanvägning av prognoserna
+Ingen av prognosvariablerna bedöms i numerära tal, vilket innebär att det inte går att beräkna totalt utbud jämfört med total efterfrågan. I ställer använder modellen ett poängsystem där positiva värden indikerar starkare arbetsmarknad, eller att det är lättare att hitta ett jobb, och negativa värden en svagare arbetsmarknad, eller att det svårare att hitta ett jobb.
+
+Både utbudsprognosen och efterfrågeprognosen har ett värde mellan minus två och plus två. Dessa läggs sedan samman till en sammantagen bedömning av arbetsmarknaden för utbildningen. Det ger en skala mellan minus fyra och plus fyra. Poängen överförs sedan till en skala som indikerar om det är lättare eller svårare att få jobb, enligt nedan.
+
+•	Poäng < -1 innebär att det är svårare att få jobb.
+•	Poäng mellan -1 och 1 innebär oförändrad arbetsmarknad.
+•	Poäng > 1 innebär att det är lättare att få jobb.
+
 
