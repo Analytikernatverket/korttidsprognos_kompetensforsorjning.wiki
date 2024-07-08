@@ -3,11 +3,13 @@ Modellen kört till största del i SCB:s Monamiljö. Undantaget är befolkningsp
 Modellen gör prognos på den sysselsatta befolkningen efter bostadsort.
 # Utbudet
 Utbudsprognosen beskriver flöden ut och in i en utbildning. Det är sex flöden som studeras, tre inflöden och tre utflöden. Dessa flöden hänger ihop på så sätt att ett inflöde motsvaras av ett utflöde. Det ger tre typer av flöden;
-	Åldersflöden där individer tillkommer en utbildning eller lämnar en på grund av ålder.
-	Utbildningsflöden där individer tillkommer en utbildning eller lämnar en på grund av att individen utbildar sig.
-	Flyttflöden där individer flyttar till eller från den geografiska prognosregionen.
+* Åldersflöden där individer tillkommer en utbildning eller lämnar en på grund av ålder.
+* Utbildningsflöden där individer tillkommer en utbildning eller lämnar en på grund av att individen utbildar sig.
+* Flyttflöden där individer flyttar till eller från den geografiska prognosregionen.
+
 Figur 1 illustrerar dessa flöden med ett exempel från Västmanlands län
-	Figur 1 Exempel på utbildningsflöden för sjuksköterskeutbildade i Västmanland mellan 2011 och 2012
+
+Figur 1 Exempel på utbildningsflöden för sjuksköterskeutbildade i Västmanland mellan 2011 och 2012
 	 
 ## Åldersflöde
 Inflödet till en utbildning efter ålder benämns åldersinträde och är individer som tillkommer populationen när de uppnått populationens lägsta ålder. Detta brukar vara 20 år i de flesta prognoser.
