@@ -48,6 +48,7 @@ Förklarande text finns i fliken. Dessa variabler styr beräkning och resultatpr
 Här skriv åldersgrupperna för skattning av koefficienter in. De flesta delregioner är så små att skattningarna måste göras för åldersgrupper. Prognosen görs på enskilda åldrar men använder skattningarna för respektive åldersgrupp.
 ### Utbildningskoder
 Består av två kolumner. sunRuapGrp är sun2000Grp koden och sunRuapGrpNamn är gruppen i klartext. En rad som inte motsvaras av sun2000Grp är 75S, Specialistsjuksköterskeutbildningen. Denna delar upp från Sjuksköterskeutbildning i hårdkod i skriptet. Önskvärt är att hitta en alternativ metod för att identifiera utbildningarna. I denna version används endast sun2000Grp för den finns som tidserie över hela perioden.
+
 Denna flik bör inte ändras.d
 ### Utbildningsgrupper och UtbildningsgrupperNycklar
 Denna tabell kopplar sun2000Grp till en utbildningsgrupp. Nycklarna till koderna finns i fliken UtbildningsgrupperNycklar.
@@ -57,7 +58,7 @@ Denna flik innehåller antalet 20-åringar i prognoskommunerna enligt befolkning
 Texterna som förklarar prognosutvecklingen i powerpointen. Bör inte ändras.
 # Förberedande körning.
 Först måste SQL-filerna i mappen \SQL köras i den ordning de är numrerade. De ser till att rätt data finns för modellen och att senast tillgängliga data används. Här kan det bli lite fel eftersom Mona-miljön inte ör standardiseras mellan Regionerna. Tänk på att rätt projektnummer måste användas.
-Själva prognosarbetet börjra med att skriptet \Modellfiler\1_KoefficientSkattning.R körs och skapar filen \Konfiguration\koefficienter.xlxs. Vill man påverka hur modellen göra beräkningar är det i denna fil som ändringar görs. De variabler som kan ändras är under fliken Koefficienter: kUtflyttade, kVidareutbildade, kExaminerade, KInflyttade. Dessa koefficienter motsvarar andelar av populationen.
+Själva prognosarbetet börjaa med att skriptet \Modellfiler\1_KoefficientSkattning.R körs och skapar filen \Konfiguration\koefficienter.xlxs. Vill man påverka hur modellen göra beräkningar är det i denna fil som ändringar görs. De variabler som kan ändras är under fliken Koefficienter: kUtflyttade, kVidareutbildade, kExaminerade, KInflyttade. Dessa koefficienter motsvarar andelar av populationen.
 Under fliken Aldersintrade kan mAldersIntrade ändras. Den visar andelen av tjugoåringar som har en viss utbildning. Variabeln används för att beräkna åldersinträde.
 Fliken syssGrad används inte.
 # Prognoskörningen
