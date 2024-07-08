@@ -82,4 +82,4 @@ C.KP_utbTillhorighet.sql skapar en tabell med individens utbildning. Det skripet
 
 Skriptet D.KP_IndataFlöde skapar en tabell, Pxxxx.KP_IndataFlode, som visar individens förändrade status i bostadskommun, utbildning och ålder mellan två år. Filen är basen för prognosen av utbildningsflöden.
 
-E_KP_syssPerUtbGrp skapar en tabell, Pxxxx.KÅ_syssPerUtbGrp, med förvärvsgraden för respektive utbildning, ålder och kommun. Detta är fortfarande experimentellt och ännu inte implementerat i prognosmodellen. Skriptet måste dock köras för det finns vissa anrop till tabellen i prognoskoden.
+E_KP_syssPerUtbGrp skapar en tabell, Pxxxx.KP_syssPerUtbGrp, med förvärvsgraden för respektive utbildning, ålder och kommun. Detta är fortfarande experimentellt och ännu inte implementerat i prognosmodellen. Skriptet måste dock köras för det finns vissa anrop till tabellen i prognoskoden.
