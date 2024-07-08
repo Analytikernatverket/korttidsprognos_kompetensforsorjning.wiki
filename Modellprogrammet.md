@@ -6,6 +6,10 @@ Modellen är organiserad i mappar enligt följande struktur:
 
 * Modellfiler
 
+* * 1_KoefficientSkattning.R
+
+* * 2_Prognoskörning
+
 * * * Delfiler
 
 * * * E_PowerpointHjälpfiler
@@ -35,10 +39,6 @@ Modellen är organiserad i mappar enligt följande struktur:
 * * * * Hjälpfiler
 
 * * * * * inlasningStyrvariabler.R
-
-* * 1_KoefficientSkattning.R
-
-* * 2_Prognoskörning
 
 * Resultatfiler
 
