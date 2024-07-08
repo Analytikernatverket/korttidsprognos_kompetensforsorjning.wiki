@@ -19,7 +19,7 @@ Utflödet från en utbildning efter ålder benämns åldersutträde. Detta är i
 
 Åldersinflödet skattas efter en befolkningsprognos. Det kan vara SCB:s regionala eller en annan prognos. Det totala antalet i inträdesåldern multipliceras med andelen som har en viss utbildning och läggs till utbildningen. Beräkningen sker enligt formeln:
 
-Åldersinflöde till utbildning〗_t= Historisk andel nytillkommna med utbildningen*〖Antal nytillkomna enligt prognos〗_t
+_Åldersinflöde till utbildning〗_t= Historisk andel nytillkommna med utbildningen*〖Antal nytillkomna enligt prognos〗_t_
 
 Åldersutträdet beräknas genom att de som är över populationens högsta ålder tass bort från populationen. Modellen beräknar inga döda. Detta för att antalet döda i populationen är lågt och därmed antas inte påverkar resultatet.
 
@@ -46,7 +46,7 @@ _〖Antal inflyttade〗_t=Historisk andel som inflyttat*〖Antal med utbildninge
 
 Antalet examina beräknas på motsvarande sätt:
 
-〖Antal utflyttade〗_t=Historisk andel som utflyttat *〖Antal med utbildningen〗_(t-1)
+_〖Antal utflyttade〗_t=Historisk andel som utflyttat *〖Antal med utbildningen〗_(t-1)_
 
 ## Utbudsprognosens beräkning
 Modellen skattas på samma sätt som en befolkningsprognos. Först skattas sannolikheter för att en individ deltar i utbildningsflödet och i vilken riktning. Dessa sannolikheter är grunden för själva prognosen.
