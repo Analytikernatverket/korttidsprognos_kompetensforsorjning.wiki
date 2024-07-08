@@ -39,7 +39,7 @@ För att få rätt layout på PowerPointen måste PowerPoint-filen \Korttidsprog
 _Tänk på att_ personnummer ibland används i koden och de är också märkta med projektnummer.
 # Förberedelser inför körning av prognosen.
 Innan modellen körs måste den konfigureras. Det görs i excelfilen styrfil.xlsx som finns i mappen \Modellfiler\Hjälpfiler\. Filen innehåller nedanstående flikar.
-## Fliken omrade
+## omrade
 Innehåller en tabell med Sveriges samtliga kommuner. De kommuner som inte ska vara med i prognosen får värdet ”Övriga Sverige” i kolumnen ”Regiondel_namn”. För de kommuner som ska vara med skrivs deras regiondel in i kolumnen. Ska kommunen ha en egen prognos så skrivs kommunnamnet in, ska kommunen vara med i en delregion av länet, eller länsöverskridande, så skrivs namnet på länsdelen in, t.ex. ”Norra länet”. Ska prognosen om fatta hela länet skrivs länsnamnet in. Prognosen är flexibel och styrs av de gruppnamn som finns i filen utan begränsning av antalet.
 ## styrVariabler
 Förklarande text finns i fliken. Dessa variabler styr beräkning och resultatpresentation.
