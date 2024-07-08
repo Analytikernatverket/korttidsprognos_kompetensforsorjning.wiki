@@ -75,8 +75,8 @@ Ingen av prognosvariablerna bedöms i numerära tal, vilket innebär att det int
 
 Både utbudsprognosen och efterfrågeprognosen har ett värde mellan minus två och plus två. Dessa läggs sedan samman till en sammantagen bedömning av arbetsmarknaden för utbildningen. Det ger en skala mellan minus fyra och plus fyra. Poängen överförs sedan till en skala som indikerar om det är lättare eller svårare att få jobb, enligt nedan.
 
-•	Poäng < -1 innebär att det är svårare att få jobb.
-•	Poäng mellan -1 och 1 innebär oförändrad arbetsmarknad.
-•	Poäng > 1 innebär att det är lättare att få jobb.
+* Poäng < -1 innebär att det är svårare att få jobb.
+* Poäng mellan -1 och 1 innebär oförändrad arbetsmarknad.
+* Poäng > 1 innebär att det är lättare att få jobb.
 
 
