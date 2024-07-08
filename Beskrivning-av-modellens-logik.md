@@ -14,10 +14,15 @@ Figur 1 Exempel på utbildningsflöden för sjuksköterskeutbildade i Västmanla
 	 
 ## Åldersflöde
 Inflödet till en utbildning efter ålder benämns åldersinträde och är individer som tillkommer populationen när de uppnått populationens lägsta ålder. Detta brukar vara 20 år i de flesta prognoser.
+
 Utflödet från en utbildning efter ålder benämns åldersutträde. Detta är individer som lämnar populationen när de blir äldre än populationens högsta ålder. Detta motsvarar i princip personer som går i pension. Traditionellt har prognoser använt 64 år men då pensionsåldern har höjts kan även andra åldrar vara av intresse. Eftersom modellen använder tidigare års beteende så kommer de högre pensionsåldrarna inte slå igenom fullständigt. Andelen 65 åringar som går i pension i modellen antals vara det samma som de senaste åren.
+
 Åldersinflödet skattas efter en befolkningsprognos. Det kan vara SCB:s regionala eller en annan prognos. Det totala antalet i inträdesåldern multipliceras med andelen som har en viss utbildning och läggs till utbildningen. Beräkningen sker enligt formeln:
-〖Åldersinflöde till utbildning〗_t= Historisk andel nytillkommna med utbildningen*〖Antal nytillkomna enligt prognos〗_t
+
+〖Åldersinflöde till utbildning〗_t= Historisk andel nytillkommna med utbildningen*〖Antal nytillkomna enligt prognos〗
+
 Åldersutträdet beräknas genom att de som är över populationens högsta ålder tass bort från populationen. Modellen beräknar inga döda. Detta för att antalet döda i populationen är lågt och därmed antas inte påverkar resultatet.
+
 Populationens åldersspann definieras i modellens styrfil.
 ## Utbildningsflöden
 Individer som tillkommer en utbildning benämns examinerade och är de som under perioden tagit en examen som lett till utbildningen. Individer som lämnar en utbildning benämns vidareutbildade och de har tagit examen i en ny utbildning.
