@@ -1,20 +1,21 @@
 # Krav
 Modellen körs i SCB:s Monamiljö. Den använder följande tabeller och variabler.
-Matchningsdata med 2020 års matchning. Data finns från 2015. Tabellnamnen kan variera och det finns även andra varianter som kan vara levererad. Variabeln ska heta Match_20.
+Matchningsdata med 2020 års matchning. Data finns från 2015. Tabellnamnen kan variera och det finns även andra varianter som kan vara levererade. Variabeln ska heta Match_20.
+
 Från Stativ hämtas variablerna;
-PXXXX_LopNr_PersonNr
-Alder
-Kon
-Lan
-Kommun
-AstKommun
-SyssStat
-Sun2000Grp
-sun2020Inr
-sun2000Inr
-ExamAr
-ArbetsInk
-ForvErs
+* PXXXX_LopNr_PersonNr
+* Alder
+* Kon
+* Lan
+* Kommun
+* AstKommun
+* SyssStat
+* Sun2000Grp
+* sun2020Inr
+* sun2000Inr
+* ExamAr
+* ArbetsInk
+* ForvErs
 # Installation
 Prognosmodellen finns på analytikernätverkets github och kan laddas ner därifrån.
 Modellen laddas upp på Mona. Se till att bevara mappstrukturen. Är det problem med att ladda upp så kontakta Monasupporten på [mona@scb.se](mailto:mona@scb.se) så hjälper de er. Bäst är om de kan ladda upp zip-filen så att mappstrukturen bevaras.
