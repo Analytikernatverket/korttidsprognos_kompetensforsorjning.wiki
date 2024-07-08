@@ -19,25 +19,35 @@ Utflödet från en utbildning efter ålder benämns åldersutträde. Detta är i
 
 Åldersinflödet skattas efter en befolkningsprognos. Det kan vara SCB:s regionala eller en annan prognos. Det totala antalet i inträdesåldern multipliceras med andelen som har en viss utbildning och läggs till utbildningen. Beräkningen sker enligt formeln:
 
-〖Åldersinflöde till utbildning〗_t= Historisk andel nytillkommna med utbildningen*〖Antal nytillkomna enligt prognos〗
+_〖Åldersinflöde till utbildning〗_t= Historisk andel nytillkommna med utbildningen*〖Antal nytillkomna enligt prognos〗_t
 
 Åldersutträdet beräknas genom att de som är över populationens högsta ålder tass bort från populationen. Modellen beräknar inga döda. Detta för att antalet döda i populationen är lågt och därmed antas inte påverkar resultatet.
 
 Populationens åldersspann definieras i modellens styrfil.
 ## Utbildningsflöden
 Individer som tillkommer en utbildning benämns examinerade och är de som under perioden tagit en examen som lett till utbildningen. Individer som lämnar en utbildning benämns vidareutbildade och de har tagit examen i en ny utbildning.
+
 Ett krav för att klassificeras som examinerad eller vidareutbildad är att personenen har varit folkbokförd i samma delregion både året föret och året för examen.
+
 Modellen har en förenklas beräkning av antalet vidareutbildade och examinerade. Antalet vidareutbildade beräknas utifrån antalet som lämnat utbildningen på grund av ny examen delat med antalet som har utbildningen året innan. Beräkningen sker för varje ålder enligt formeln:
-〖Antal vidareutbildade〗_t=Historisk andel som vidareutbildar sig*〖Antal med utbildningen〗_(t-1)
+
+_〖Antal vidareutbildade〗_t=Historisk andel som vidareutbildar sig*〖Antal med utbildningen〗_(t-1)_
+
 Antalet examina beräknas på motsvarande sätt:
-〖Antal examinerade〗_t=Historisk andel som examinerats *〖Antal med utbildningen〗_(t-1)
+
+_〖Antal examinerade〗_t=Historisk andel som examinerats *〖Antal med utbildningen〗_(t-1)_
+
 Fördelen med denna metod är att det inte behövs skattas en flödes¬matris med varje vidareutbildning från en utbildning till alla andra tänkbara. Nackdelen är att felkällan blir lite större, men med tanke på den korta prognoshorisonten bör detta inte ställa till något större problem.
 ## Flyttflöde
 Flyttflödet består av de som flyttar in eller ut ur en delregion mellan två år. De som är folkbokförda i delregionen under aktuellt år men inte året innan benämns inflyttade. De som var folkbokförda året innan aktuellt år men inte under det aktuella året benämns utflyttade.
 Flyttflödet skattas på samma sätt som utbildningsflödet med antalet in- och utflyttade i förhållande till antalet med utbildningen året innan. Formlerna är:
-〖Antal inflyttade〗_t=Historisk andel som inflyttat*〖Antal med utbildningen〗_(t-1)
+
+_〖Antal inflyttade〗_t=Historisk andel som inflyttat*〖Antal med utbildningen〗_(t-1)_
+
 Antalet examina beräknas på motsvarande sätt:
+
 〖Antal utflyttade〗_t=Historisk andel som utflyttat *〖Antal med utbildningen〗_(t-1)
+
 ## Utbudsprognosens beräkning
 Modellen skattas på samma sätt som en befolkningsprognos. Först skattas sannolikheter för att en individ deltar i utbildningsflödet och i vilken riktning. Dessa sannolikheter är grunden för själva prognosen.
 Prognosen startar vid ett basår (år 0), det senaste året som det finns data för, och beräknar flödena till nästa år utifrån de tidigare skattade sannolikheterna. När det nya året (år 1) är färdig skattat så blir det ett nytt basår för skattningarna av nästa år (år 2). Modellen fortsätter sedan beräkna år efter år till hela prognosperioden är beräknad. 
