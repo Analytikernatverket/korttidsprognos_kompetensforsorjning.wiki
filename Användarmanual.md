@@ -62,8 +62,10 @@ Själva prognosarbetet börjaa med att skriptet \Modellfiler\1_KoefficientSkattn
 Under fliken Aldersintrade kan mAldersIntrade ändras. Den visar andelen av tjugoåringar som har en viss utbildning. Variabeln används för att beräkna åldersinträde.
 Fliken syssGrad används inte.
 # Prognoskörningen
-Själva prognosarbetet börjar med att skriptet \Modellfiler\1_KoefficientSkattning.R körs och skapar filen \Konfiguration\koefficienter.xlxs. Vill man påverka hur modellen göra beräkningar är det i denna fil som ändringar görs. De variabler som kan ändras är under fliken Koefficienter: kUtflyttade, kVidareutbildade, kExaminerade, KInflyttade. Dessa koefficienter motsvarar andelar av populationen.
+Själva prognosarbetet börjar med att skriptet \Modellfiler\1_KoefficientSkattning.R körs och skapar filen \Konfiguration\koefficienter.xlxs. Vill man påverka hur modellen gör beräkningarna är det i denna fil som ändringar görs. De variabler som kan ändras är under fliken Koefficienter: kUtflyttade, kVidareutbildade, kExaminerade, KInflyttade. Dessa koefficienter motsvarar andelar av populationen.
 Under fliken Aldersintrade kan mAldersIntrade ändras. Den visar andelen av tjugoåringar som har en viss utbildning. Variabeln används för att beräkna åldersinträde.
+
 Fliken syssGrad används inte.
+
 Prognosen körs sedan med skriptet \Modellfiler\2_Prognoskörning och tar cirka 11 minuter för Skåne län.
 Resultatfilerna finns under \Resultatfiler och består av excel-filer med prognosdata och en powerpoint för varje regiondel där utbildningsprognoserna presenteras för varje regiondel.
