@@ -10,6 +10,7 @@ Utbudsprognosen beskriver flöden ut och in i en utbildning. Det är sex flöden
 Figur 1 illustrerar dessa flöden med ett exempel från Västmanlands län
 
 Figur 1 Exempel på utbildningsflöden för sjuksköterskeutbildade i Västmanland mellan 2011 och 2012
+
 	 
 ## Åldersflöde
 Inflödet till en utbildning efter ålder benämns åldersinträde och är individer som tillkommer populationen när de uppnått populationens lägsta ålder. Detta brukar vara 20 år i de flesta prognoser.
